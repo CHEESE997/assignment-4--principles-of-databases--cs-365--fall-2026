@@ -1,15 +1,10 @@
-
 <?php
-
-// Database configuration
 
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'student_passwords');
 define('DB_USER', 'passwords_user');
 define('DB_PASS', '');
 
-// Encryption configuration
-// Must match the key used in mysql/setup.sql.
 
 define('ENCRYPTION_KEY', 'assignment4-demo-encryption-key');
 

@@ -28,10 +28,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         switch ($action) {
 
-            // =========================================
-            // SEARCH
-            // =========================================
-
             case 'search':
 
                 $searchTerm = trim($_POST['search_term'] ?? '');
@@ -47,11 +43,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 }
 
                 break;
-
-
-            // =========================================
-            // INSERT
-            // =========================================
 
             case 'insert':
 
@@ -69,11 +60,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $message = 'New website account inserted successfully.';
 
                 break;
-
-
-            // =========================================
-            // UPDATE
-            // =========================================
 
             case 'update':
 
@@ -107,11 +93,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                 break;
 
-
-            // =========================================
-            // DELETE
-            // =========================================
-
             case 'delete':
 
                 $conditions = [];
@@ -138,11 +119,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $message = $deleted . ' record(s) deleted.';
 
                 break;
-
-
-            // =========================================
-            // CLEAR RESULTS
-            // =========================================
 
             case 'clear':
 
@@ -171,8 +147,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     }
 }
 
-
-// Available fields for updates and matching
 $availableFields = [
     'first_name' => 'First Name',
     'last_name' => 'Last Name',
@@ -218,11 +192,6 @@ $availableFields = [
 
     </header>
 
-
-    <!-- ========================================= -->
-    <!-- CLEAR RESULTS BUTTON                      -->
-    <!-- ========================================= -->
-
     <form method="POST" class="clear-form">
 
         <button type="submit"
@@ -235,11 +204,6 @@ $availableFields = [
         </button>
 
     </form>
-
-
-    <!-- ========================================= -->
-    <!-- MESSAGES                                  -->
-    <!-- ========================================= -->
 
     <?php if ($message !== ''): ?>
 
@@ -261,11 +225,6 @@ $availableFields = [
         </div>
 
     <?php endif; ?>
-
-
-    <!-- ========================================= -->
-    <!-- SEARCH FORM                               -->
-    <!-- ========================================= -->
 
     <section class="form-section">
 
@@ -295,11 +254,6 @@ $availableFields = [
         </form>
 
     </section>
-
-
-    <!-- ========================================= -->
-    <!-- INSERT FORM                               -->
-    <!-- ========================================= -->
 
     <section class="form-section">
 
@@ -380,11 +334,6 @@ $availableFields = [
         </form>
 
     </section>
-
-
-    <!-- ========================================= -->
-    <!-- UPDATE FORM                               -->
-    <!-- ========================================= -->
 
     <section class="form-section">
 
@@ -498,11 +447,6 @@ $availableFields = [
 
     </section>
 
-
-    <!-- ========================================= -->
-    <!-- DELETE FORM                               -->
-    <!-- ========================================= -->
-
     <section class="form-section">
 
         <h2>Delete Existing Entry</h2>
@@ -582,11 +526,6 @@ $availableFields = [
         </form>
 
     </section>
-
-
-    <!-- ========================================= -->
-    <!-- SEARCH RESULTS                            -->
-    <!-- ========================================= -->
 
     <?php if ($showResults): ?>
 
