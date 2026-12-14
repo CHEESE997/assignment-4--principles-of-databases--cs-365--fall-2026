@@ -1,9 +1,3 @@
-
--- =====================================================
--- Assignment 4 - Principles of Databases
--- Database: student_passwords
--- =====================================================
-
 -- Remove existing database and database user
 DROP DATABASE IF EXISTS student_passwords;
 
